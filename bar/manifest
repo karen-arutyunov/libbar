@@ -1,6 +1,6 @@
 : 1
 name: bar
-version: 0.1.3-a.0.z
+version: 0.1.3
 type: exe
 language: c++
 summary: bar C++ executable
